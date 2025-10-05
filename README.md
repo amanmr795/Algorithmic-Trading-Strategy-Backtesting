@@ -1,4 +1,5 @@
 Algorithmic Trading Strategy Backtesting Engine
+
 A comprehensive Python script for backtesting a Simple Moving Average (SMA) Crossover trading strategy. This engine is capable of running detailed simulations on a single asset as well as vectorized backtests on a multi-asset portfolio, including international assets with different trading calendars like the NYSE and NSE (NIFTY 50).
 
 Key Features
